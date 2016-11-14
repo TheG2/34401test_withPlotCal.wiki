@@ -35,7 +35,7 @@ will popup.
 **Video of freq:** An version with slightly different layout is used in the video, but the it includes
 entering the VISA_ID, Freq Sweep Params, and the performing a few sweeps.
 
-[![Usage Vid](https://img.youtube.com/vi/OFMz4BTxJdA/0.jpg)](https://www.youtube.com/watch?v=OFMz4BTxJdA&t=0s)
+[![Usage Vid](https://img.youtube.com/vi/OFMz4BTxJdA/1.jpg)](https://www.youtube.com/watch?v=OFMz4BTxJdA&t=0s)
 [Freq Sweep Video](https://www.youtube.com/watch?v=OFMz4BTxJdA&t=0s)
 
 
