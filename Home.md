@@ -36,7 +36,7 @@ will popup.
 entering the VISA_ID, Freq Sweep Params, and the performing a few sweeps.
 
 
-[Freq Sweep Video](https://www.youtube.com/watch?v=OFMz4BTxJdA&t=14s)
+[Freq Sweep Video](https://www.youtube.com/watch?v=OFMz4BTxJdA&t=0s)
 
 
 **Contributing:** A secondary purpose of this effort is testing a SQL schema and class definition for test object. 
