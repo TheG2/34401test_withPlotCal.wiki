@@ -32,6 +32,13 @@ will popup.
 
 ![Annotated Gui](https://github.com/TheG2/34401test_withPlotCal/blob/master/34401DMM_ESG_MainForm.png)
 
+**Video of freq:** An version with slightly different layout is used in the video, but the it includes
+entering the VISA_ID, Freq Sweep Params, and the performing a few sweeps.
+
+
+[Freq Sweep Video](https://www.youtube.com/watch?v=OFMz4BTxJdA&t=14s)
+
+
 **Contributing:** A secondary purpose of this effort is testing a SQL schema and class definition for test object. 
 The SQL schema and test object classes are used in another Test data management application effort. Any ides or insights
 about Test data management approach with a bias toward RF and Satcom equipment would be welcomed. 
